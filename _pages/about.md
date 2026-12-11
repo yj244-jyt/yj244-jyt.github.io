@@ -29,6 +29,10 @@ Tang, W., <strong class="publication-author">Jin, Y.</strong>, & Wang, X. (2026)
 
 Investigating equivariant learning methods and 3D point-cloud-based robot policies.
 
+### Diffusion-Guided Progressive Focused Transformer <a class="project-github-link" href="https://github.com/yj244-jyt/DG-PFT" title="View project on GitHub" aria-label="View Diffusion-Guided Progressive Focused Transformer on GitHub"><i class="fab fa-github" aria-hidden="true"></i></a>
+
+A diffusion-guided transformer for efficient ×4 image super-resolution.
+
 ### SLAM Accuracy Evaluation using Hand-Eye Calibration <a class="project-github-link" href="https://github.com/yj244-jyt/ego-robot-calibration-public" title="View project on GitHub" aria-label="View SLAM Accuracy Evaluation using Hand-Eye Calibration on GitHub"><i class="fab fa-github" aria-hidden="true"></i></a>
 
 A device-independent test for evaluating SLAM accuracy with hand-eye calibration, synchronized trajectory replay, and separate translation and rotation error reporting.

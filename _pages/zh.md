@@ -26,6 +26,10 @@ Tang, W., <strong class="publication-author">Jin, Y.</strong>, & Wang, X. (2026)
 
 研究等变学习方法与基于三维点云的机器人策略。
 
+### 扩散引导的渐进式聚焦 Transformer <a class="project-github-link" href="https://github.com/yj244-jyt/DG-PFT" title="在 GitHub 上查看项目" aria-label="在 GitHub 上查看扩散引导的渐进式聚焦 Transformer 项目"><i class="fab fa-github" aria-hidden="true"></i></a>
+
+一种由扩散模型引导的 Transformer，用于高效的 ×4 图像超分辨率重建。
+
 ### 使用手眼标定进行 SLAM 精度评估 <a class="project-github-link" href="https://github.com/yj244-jyt/ego-robot-calibration-public" title="在 GitHub 上查看项目" aria-label="在 GitHub 上查看使用手眼标定进行 SLAM 精度评估项目"><i class="fab fa-github" aria-hidden="true"></i></a>
 
 一个与设备无关的测试，用于通过手眼标定、同步轨迹回放以及分别报告平移和旋转误差来评估 SLAM 精度。
